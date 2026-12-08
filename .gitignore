@@ -1,0 +1,26 @@
+# CMake build output
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+Testing/
+
+# vcpkg manifest output
+vcpkg_installed/
+
+# SQLite runtime databases and backups
+*.db
+*.db-shm
+*.db-wal
+*.db.bak
+
+# Generated CSV reports
+*.csv
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
