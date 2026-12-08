@@ -1,5 +1,6 @@
 #include "smartstock.hpp"
 
+#include <sqlite3.h>
 #include <algorithm>
 #include <array>
 #include <cctype>

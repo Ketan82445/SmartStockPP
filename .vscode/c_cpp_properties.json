@@ -1,0 +1,34 @@
+{
+  "configurations": [
+    {
+      "name": "Win32",
+      "includePath": [
+        "${workspaceFolder}/include",
+        "${workspaceFolder}/build/vcpkg_installed/x64-windows/include",
+        "${workspaceFolder}/build/vcpkg_installed/x64-mingw-static/include",
+        "${default}"
+      ],
+      "defines": [
+        "_UNICODE",
+        "UNICODE"
+      ],
+      "cStandard": "c17",
+      "cppStandard": "c++20",
+      "configurationProvider": "ms-vscode.cmake-tools",
+      "compileCommands": "${workspaceFolder}/build/compile_commands.json"
+    },
+    {
+      "name": "Linux",
+      "includePath": [
+        "${workspaceFolder}/include",
+        "${workspaceFolder}/build/vcpkg_installed/x64-linux/include",
+        "${default}"
+      ],
+      "cStandard": "c17",
+      "cppStandard": "c++20",
+      "configurationProvider": "ms-vscode.cmake-tools",
+      "compileCommands": "${workspaceFolder}/build/compile_commands.json"
+    }
+  ],
+  "version": 4
+}

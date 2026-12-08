@@ -197,6 +197,14 @@ All calculations live in [src/intelligence.cpp](file:///home/ketan/.gemini/antig
 
 On first run, `smartstock` creates `smartstock.db` in the current working directory and seeds demo accounts and 61 days of sample sales history. Delete `smartstock.db` (and `-wal`/`-shm` files) to reset the demo database.
 
+### VS Code Troubleshooting (Windows & Linux)
+
+- **Do not use the single-file Run / "Run C/C++ File" button on `src/main.cpp`** (`smartstock.hpp: No such file or directory`). SmartStock++ has multiple `.cpp` files and links SQLite3 through CMake. Use the VS Code **CMake: Build Release** task (`Ctrl+Shift+B`) or run the `cmake` commands above in the terminal.
+- **If IntelliSense shows `cannot open source file "optional"` or `"sqlite3.h"`:**
+  1. Ensure a C++20 compiler is installed (Visual Studio 2022 C++ Build Tools on Windows, or `build-essential` on Linux).
+  2. Run `cmake -S . -B build` once so `vcpkg` downloads/builds `sqlite3` into `build/vcpkg_installed/` and CMake generates `build/compile_commands.json`.
+  3. In VS Code, open Command Palette (`Ctrl+Shift+P`) -> **C/C++: Select IntelliSense Configuration...** and choose your installed compiler or **Use CMake Tools**.
+
 ---
 
 ## 9. Testing and CI

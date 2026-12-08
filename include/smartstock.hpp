@@ -1,11 +1,13 @@
 #pragma once
 
-#include <sqlite3.h>
 #include <memory>
 #include <stdexcept>
 #include <string>
 #include <utility>
 #include <vector>
+
+struct sqlite3;
+struct sqlite3_stmt;
 
 namespace smartstock {
 
